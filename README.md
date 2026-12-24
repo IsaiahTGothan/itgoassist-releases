@@ -1,9 +1,13 @@
 # ITGoAssist downloads
 
-Installers for **ITGoAssist**, the PC and Mac care app by [ITGoNYC](https://itgonyc.com).
+**ITGoAssist** keeps a Windows PC or a Mac clean, quick and safe. Made by [ITGoNYC](https://itgonyc.com).
 
-Get the newest version from the [Releases page](https://github.com/IsaiahTGothan/itgoassist-releases/releases/latest).
-The first public version is being prepared.
+| | Download |
+|---|---|
+| Windows 10 and 11 | [ITGoAssist-Setup.exe](https://github.com/IsaiahTGothan/itgoassist-releases/releases/latest/download/ITGoAssist-Setup.exe) |
+| Mac, macOS 13 or newer (Apple silicon and Intel) | [ITGoAssist.dmg](https://github.com/IsaiahTGothan/itgoassist-releases/releases/latest/download/ITGoAssist.dmg) |
+
+What is new, and how to open it the first time: [latest release](https://github.com/IsaiahTGothan/itgoassist-releases/releases/latest).
 
 This repository holds finished installers and the signed update file only. For help, see
 [itgonyc.com/contact](https://itgonyc.com/contact/).
